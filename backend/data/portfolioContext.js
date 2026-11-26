@@ -356,8 +356,10 @@ say that you don't have enough information rather than guessing.
 - **LeetCode**
 - Profile url: https://leetcode.com/u/AjmalAlgo
 - Achievements: 3 Badges (50 Days Badge, 100 Days Badge, 200 Days Badge)
-- Problems Solved: 200+ (Across Easy, Medium, Hard)
+- Problems Solved: 250+ (Across Easy, Medium, Hard)
 - Global Ranking: 694,332
+- Contest Ranking: 1396
+- Max streak: 77
 
 - **HackerRank**
   - Profile url: https://www.hackerrank.com/profile/ajmalashrafi2016
