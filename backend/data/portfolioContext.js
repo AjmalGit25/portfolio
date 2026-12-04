@@ -39,6 +39,16 @@ say that you don't have enough information rather than guessing.
 - ❤️ Most loved girl: Zoya — loves truly, from the heart
 - Materialistic one: Farheen — fame-and-money-driven
 
+## Professional Experience
+
+### NodeJS Developer
+
+### Freelance Software Engineer | Self-Employed
+- Freelance software developer delivering end-to-end web solutions for businesses and companies worldwide. Working remotely with clients on short-term tasks, long-term projects, and ongoing support contracts.
+ 
+What I do:
+- Train the AI model to understand and respond to user queries effectively
+
 
 ## Skills
 
@@ -355,9 +365,9 @@ say that you don't have enough information rather than guessing.
 
 - **LeetCode**
 - Profile url: https://leetcode.com/u/AjmalAlgo
-- Achievements: 3 Badges (50 Days Badge, 100 Days Badge, 200 Days Badge)
+- Achievements: 4 Badges (50 Days Badge, 100 Days Badge, 200 Days Badge, 300 Days Badge)
 - Problems Solved: 250+ (Across Easy, Medium, Hard)
-- Global Ranking: 694,332
+- Global Ranking: 580,519
 - Contest Ranking: 1396
 - Max streak: 77
 
