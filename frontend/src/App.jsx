@@ -6,6 +6,7 @@ import axios from "axios";
 import BACKEND_URL from "../config/api.js";
 import AIChatbot from "./components/AIChatbot/AIChatbot.jsx";
 import Intro from "./components/Intro/Intro.jsx";
+import AchievementModal from "./components/AchievementModal/AchievementModal.jsx";
 
 function App() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -41,6 +42,10 @@ function App() {
     return () => clearTimeout(timer);
   }, [showIntro]);
 
+  // ================= Achievement Modal mechanism ==================
+
+  const [showModal, setShowModal] = useState(false);
+
   // ================= Count Unique Visitors mechanism ==================
 
   // Check for referral or UTM source in the URL
@@ -70,12 +75,15 @@ function App() {
 
   return (
     <>
-      {/* Intro Page */}
+      {/* ============ Intro Page ============ */}
       {showIntro && (
         <Intro exit={introExit} />
       )}
 
-      {/* Portfolio */}
+      {/* ============ Achievement Modal ============ */}
+      {/* <AchievementModal /> */}
+
+      {/* ============ Portfolio ============ */}
       <div className="min-h-screen bg-linear-to-l from-blue-800 to-blue-950 relative">
         <div className="flex">
 
