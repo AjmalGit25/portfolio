@@ -42,10 +42,6 @@ function App() {
     return () => clearTimeout(timer);
   }, [showIntro]);
 
-  // ================= Achievement Modal mechanism ==================
-
-  const [showModal, setShowModal] = useState(false);
-
   // ================= Count Unique Visitors mechanism ==================
 
   // Check for referral or UTM source in the URL
@@ -73,6 +69,26 @@ function App() {
     axios.post(`${BACKEND_URL}/api/v1/visitors`, { visitorId, source });
   }, []);
 
+
+
+  // ================= Achievement Modal mechanism ==================
+  const [showModal, setShowModal] = useState(false);
+
+  // Show the Achievement Modal after 5 seconds
+  useEffect(() => {
+    // Check if modal has already appeared in this session
+    const hasSeenModal = sessionStorage.getItem("achievementModalShown");
+
+    if (hasSeenModal) return;
+
+    const timer = setTimeout(() => {
+      setShowModal(true);
+      sessionStorage.setItem("achievementModalShown", "true");
+    }, 10000);
+
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
     <>
       {/* ============ Intro Page ============ */}
@@ -81,7 +97,7 @@ function App() {
       )}
 
       {/* ============ Achievement Modal ============ */}
-      {/* <AchievementModal /> */}
+      {showModal && <AchievementModal />}
 
       {/* ============ Portfolio ============ */}
       <div className="min-h-screen bg-linear-to-l from-blue-800 to-blue-950 relative">

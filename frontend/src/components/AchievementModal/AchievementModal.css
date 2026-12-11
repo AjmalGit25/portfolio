@@ -1,9 +1,7 @@
 :root {
   --electric-border-color: #2582e0;
   --electric-light-color: oklch(from var(--electric-border-color) l c h);
-  --gradient-color: oklch(
-    from var(--electric-border-color) 0.3 calc(c / 2) h / 0.4
-  );
+  --gradient-color: oklch(from var(--electric-border-color) 0.3 calc(c / 2) h / 0.4);
   --color-neutral-900: oklch(0.185 0 0);
 }
 
@@ -13,17 +11,45 @@
   position: absolute;
   inset: 0;
   padding: 1px;
-  background: linear-gradient(
-    150deg,
-    rgba(72, 246, 255, 0.7) 16.73%,
-    rgba(255, 255, 255, 0.08) 30.2%,
-    rgba(255, 255, 255, 0.08) 68.2%,
-    rgba(255, 255, 255, 0.6) 81.89%
-  );
+  background: linear-gradient(150deg,
+      rgba(72, 246, 255, 0.7) 16.73%,
+      rgba(255, 255, 255, 0.08) 30.2%,
+      rgba(255, 255, 255, 0.08) 68.2%,
+      rgba(255, 255, 255, 0.6) 81.89%);
   border-radius: inherit;
   mask: linear-gradient(#fff 0 0) content-box,
-        linear-gradient(#fff 0 0);
+    linear-gradient(#fff 0 0);
   mask-composite: xor;
   -webkit-mask-composite: xor;
   pointer-events: none;
+}
+
+@keyframes fadeBackground {
+  from {
+    background-color: rgba(0, 0, 0, 0);
+  }
+
+  to {
+    background-color: rgba(0, 0, 0, 0.5);
+  }
+}
+
+.fade-background {
+  animation: fadeBackground 3s ease-out;
+}
+
+@keyframes riseUp {
+  from {
+    opacity: 0;
+    transform: scale(90%);
+  }
+
+  to {
+    opacity: 100%;
+    transform: scale(100%);
+  }
+}
+
+.rise-up{
+  animation: riseUp 2s ease-in-out;
 }
