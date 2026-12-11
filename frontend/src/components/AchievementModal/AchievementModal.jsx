@@ -26,7 +26,7 @@ export default function AchievementModal() {
               <img src="./badge-background.png" alt="" className='absolute w-auto h-40' />
               <img src="./300.gif" alt="Badge_200" className="absolute w-auto h-20" onClick={(e) => e.stopPropagation()} />
             </div>
-            <span className="text-yellow-200 text-[11px] sm:text-sm font-mono font-bold">
+            <span className="text-yellow-200 text-[11px] md:text-sm font-mono font-bold">
               SOLVING PROBLEMS 300+ DAYS IN 2026
             </span>
           </div>
