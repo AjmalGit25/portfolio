@@ -233,7 +233,7 @@ function About() {
           </div>
 
           <div onClick={() => setSelected(true)} className="inline-flex items-center gap-2 border border-blue-500 bg-blue-500/30 p-1.5 px-3 text-amber-500 font-medium rounded-full w-fit cursor-pointer">
-            <img src="./Leet_200.gif" alt="Badge_200" className="w-auto h-5" />
+            <img src="./300.gif" alt="Badge_300" className="w-auto h-5" />
             <span>Active Solver</span>
           </div>
         </div>
@@ -339,16 +339,16 @@ function About() {
           onClick={() => setClosing(true)}
           className={`fixed inset-0 z-20 flex items-center justify-center bg-black/50 backdrop-blur-sm h-screen ${closing ? "fade-zoomOut" : "fade-zoomIn"}`}
         >
-          <img src="./Leet_200.gif" alt="Badge_200" className="w-auto h-50 md:h-80" onClick={(e) => e.stopPropagation()} />
+          <img src="./300.gif" alt="Badge_300" className="w-auto h-50 md:h-80" onClick={(e) => e.stopPropagation()} />
           <h3 className="absolute top-40 font-medium text-xl">
-            <div className="flex items-center gap-2">
-              <SiLeetcode className="text-orange-500" />
-              <span className="text-orange-500">LeetCode @ </span>
+            <div className="flex items-center">
+              <SiLeetcode className="text-orange-500 mr-2" />
+              <span className="text-orange-500">LeetCode/</span>
               <span className="text-blue-500">AjmalAlgo</span>
             </div>
           </h3>
           <span className="absolute bottom-40 text-amber-300 text-xs sm:text-base">
-            SOLVING PROBLEMS 200+ DAYS IN 2026
+            SOLVING PROBLEMS 300+ DAYS IN 2026
           </span>
           <span className="absolute bottom-20 text-blue-300 text-xs sm:text-base border p-1 rounded-full hover:text-blue-500 transition-colors duration-200 cursor-pointer">
             <RxCross1 size={15} />
