@@ -84,7 +84,7 @@ function App() {
     const timer = setTimeout(() => {
       setShowModal(true);
       sessionStorage.setItem("achievementModalShown", "true");
-    }, 15000);
+    }, 20000);
 
     return () => clearTimeout(timer);
   }, []);

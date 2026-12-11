@@ -9,7 +9,7 @@ export default function AchievementModal() {
 
   return (
     showModal && (
-      <div className='fixed inset-0 z-60 p-10 bg-black/50 transition-all duration-1000 flex items-center justify-center fade-background'>
+      <div className='fixed inset-0 z-60 p-10 bg-black/80 transition-all duration-1000 flex items-center justify-center fade-background'>
         {/* Modal Card */}
         <div className='relative border border-mauve-500/80 text-white rounded-lg shadow-[0px_0px_15px_rgba(100,100,200,1.0)] px-5 py-8 h-100 w-80 bg-linear-to-b from-mauve-800 to-mauve-950 rise-up'>
           <div className='flex flex-col items-center justify-between gap-5 h-full'>
