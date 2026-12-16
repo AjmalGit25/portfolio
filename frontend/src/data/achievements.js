@@ -1,6 +1,16 @@
 // JSON data for achievements
 const achievements = [
   {
+    id: 20,
+    title: "GSSoC'26 Certificate of Participation",
+    platform: "GirlScript",
+    description:
+      "Participated and open-source contribution to GirlScript Summer of Code 2026, hosted by GirlScript Foundation.",
+    year: "2026",
+    image: ["/certificates/cert20.jpg"],
+    verifyUrl: ""
+  },
+  {
     id: 19,
     title: "GfG 160 - 160 Days of Problem Solving",
     platform: "GeeksforGeeks",
