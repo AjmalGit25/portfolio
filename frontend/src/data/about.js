@@ -86,6 +86,12 @@ const codingPlatforms = [
     url: "https://www.hackerrank.com/profile/ajmalashrafi2016",
     bgColor: "bg-emerald-600"
   },
+  {
+    title: "GSSoC'26",
+    icon: "/icons/GSSoC.png",
+    url: "https://gssoc.girlscript.org/profile/9803b00c-475a-4b0e-97c8-31c200428f5c",
+    bgColor: "bg-purple-900"
+  },
 ];
 
 // Social Platforms

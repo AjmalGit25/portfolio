@@ -290,7 +290,11 @@ function About() {
                   className={`${codingPlatform.bgColor} px-3 py-1.5 rounded-lg hover:opacity-90`}
                 >
                   <div className="flex items-center gap-2 font-medium">
-                    <Icon />
+                    {typeof Icon === "string" ? (
+                      <img src={Icon} alt="" className="h-4 w-4 object-contain" />
+                    ) : (
+                      <Icon />
+                    )}
                     <span>{codingPlatform.title}</span>
                   </div>
                 </a>
