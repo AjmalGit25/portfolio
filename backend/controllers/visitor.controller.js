@@ -2,7 +2,10 @@ import Visitor from "../models/visitor.model.js";
 import { sendNewVisitorEmail } from "../services/email.service.js";
 import { UAParser } from "ua-parser-js";
 
-export const setVisitor = async (req, res) => {
+// =====================================================
+// Store Visitor Data in MongoDB
+// =====================================================
+export const storeVisitor = async (req, res) => {
   // Generate the date
   const now = new Date();
 
@@ -120,8 +123,15 @@ export const setVisitor = async (req, res) => {
   return res.status(200).json({ message: "Visitor data updated successfully!" });
 }
 
-export const getVisitor = async (req, res) => {
-  const uniqueVisitors = await Visitor.countDocuments();
 
-  return res.status(200).json({ message: "Unique visitors fetched!", uniqueVisitors });
+// =====================================================
+// Send Visitor Count to Client
+// =====================================================
+export const getVisitor = async (req, res) => {
+  try {
+    const uniqueVisitors = await Visitor.countDocuments();
+    return res.status(200).json({ message: "Unique visitors fetched!", uniqueVisitors });
+  } catch (error) {
+    return res.status(500).json({ message: "Internal server error!", error });
+  }
 }

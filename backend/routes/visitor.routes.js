@@ -1,9 +1,9 @@
 import express from "express";
-import {setVisitor, getVisitor} from "../controllers/visitor.controller.js";
+import { storeVisitor, getVisitor } from "../controllers/visitor.controller.js";
 
 const router = express.Router();
 
-router.post("/", setVisitor);
+router.post("/", storeVisitor);
 router.get("/", getVisitor);
 
 export default router;

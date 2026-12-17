@@ -36,8 +36,9 @@ dns.setDefaultResultOrder("ipv4first");     // prefer IPv4 addresses over IPv6 â
 // });
 
 
-// ====================== Send New Visitor Email ==========================
-
+// ================================================================
+// Send New Visitor's Data through Email with Resend
+// ================================================================
 export const sendNewVisitorEmail = async (formattedDate, location = {}, device, deviceType, os, browser, network, postal, timezone, source) => {
 
   // Defensive logging to inspect incoming location shape
@@ -136,9 +137,10 @@ export const sendNewVisitorEmail = async (formattedDate, location = {}, device, 
 };
 
 
-// ====================== Send Form Data (Contact Form Submission) ==========================
-
-export const sendFormDataEmail = async (formData = {}) => {
+// ================================================================
+// Send Form Data (Contact Form Submission)
+// ================================================================
+export const sendEmailWithResesnd = async (formData = {}) => {
   const { fullName, email, message } = formData;
 
   const subject = "ðŸ“© New Form Submission from Portfolio";
