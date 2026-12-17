@@ -1,11 +1,8 @@
-import twilio from "twilio";
 
 
-// ==============================================
-// Send WhatsApp notification using Twilio API
-// ==============================================
-
-const client = twilio(process.env.TWILIO_ACCOUNT_SID, process.env.TWILIO_API_KEY);
+// ================================================================
+// Send New Visitor's Data through WhatsApp with Meta WhatsApp Cloud API
+// ================================================================
 
 export const sendWhatsAppNotification = async (formattedDate, location = {}, device, deviceType, os, browser, network, postal, timezone, source) => {
   // Support multiple possible shapes: { city, region, country } or { location: { city,... } }
@@ -13,42 +10,65 @@ export const sendWhatsAppNotification = async (formattedDate, location = {}, dev
   const region = location?.region || location?.location?.region || location?.regionName || "Unknown region";
   const country = location?.country || location?.location?.country || location?.country_name || location?.countryCode || "Unknown country";
 
+  const messageBody = `👤 NEW PORTFOLIO VISITOR!
+  
+    ━━━━━━━━━━━━━━
+
+    🕒 *Date:* ${formattedDate}
+
+    📍 *Location:* ${city}, ${region}, ${country}
+
+    📱 *Device:* ${device || "Unknown"}
+
+    ⚙️ *Device Type:* ${deviceType || "Unknown"}
+
+    💻 *OS:* ${os || "Unknown"}
+
+    🌐 *Browser:* ${browser || "Unknown"}
+
+    📡 *Network:* ${network || "Unknown"}
+
+    📮 *Postal:* ${postal || "Unknown"}
+
+    🕐 *Timezone:* ${timezone || "Unknown"}
+
+    🛸 *Source:* ${source || "Direct Visit"}
+
+    ━━━━━━━━━━━━━━
+
+    _Portfolio Visitor Tracking System_`;
+
   try {
-    const message = await client.messages.create({
-      from: process.env.TWILIO_WHATSAPP_NUMBER,
-      to: process.env.MY_WHATSAPP_NUMBER,
-      body: `*👤 NEW PORTFOLIO VISITOR!*
+    const response = await fetch(
+      `https://graph.facebook.com/${process.env.WHATSAPP_API_VERSION}/${process.env.WHATSAPP_PHONE_NUMBER_ID}/messages`,
+      {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${process.env.WHATSAPP_ACCESS_TOKEN}`,
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          messaging_product: "whatsapp",
+          to: process.env.WHATSAPP_RECIPIENT_NUMBER,
+          type: "text",
+          text: {
+            body: messageBody
+          }
+        })
+      }
+    );
 
-━━━━━━━━━━━━━━
+    const data = await response.json();
 
-🕒 *Date:* ${formattedDate}
+    if (!response.ok) {
+      throw new Error(data.error?.message || "WhatsApp API request failed");
+    }
 
-📍 *Location:* ${city}, ${region}, ${country}
+    console.log("WhatsApp message sent:", data.messages?.[0]?.id);
+    return data;
 
-📱 *Device:* ${device || "Unknown"}
-
-⚙️ *Device Type:* ${deviceType || "Unknown"}
-
-💻 *OS:* ${os || "Unknown"}
-
-🌐 *Browser:* ${browser || "Unknown"}
-
-📡 *Network:* ${network || "Unknown"}
-
-📮 *Postal:* ${postal || "Unknown"}
-
-🕐 *Timezone:* ${timezone || "Unknown"}
-
-🛸 *Source:* ${source || "Direct Visit"}
-
-━━━━━━━━━━━━━━
-
-_Portfolio Visitor Tracking System_`
-    });
-    console.log("WhatsApp message sent:", message.sid);
-    return message;
   } catch (error) {
-    console.error("WhatsApp notification failed:", error.message);
+    console.error("WhatsApp notification error:", error.message);
     throw error;
   }
 }
