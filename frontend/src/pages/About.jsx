@@ -130,7 +130,7 @@ function About() {
 
         {/* Section 2: Image */}
         <section className="xl:self-start xl:mt-10 mb-5 flex-1 fade-up">
-          <div className="relative aspect-4/5 rounded-xl p-[2px] overflow-hidden">
+          <div className="relative aspect-4/5 rounded-xl p-0.5 overflow-hidden">
             {/* Animated light strip */}
             <div className="absolute -inset-full animate-[spin_5s_linear_infinite] bg-[conic-gradient(from_0deg,transparent_0_300deg,#60a5fa_330deg,#fff_350deg,transparent_360deg)]"
             />
@@ -228,7 +228,7 @@ function About() {
 
           <div className="flex-2">
             <h1 className="text-4xl font-bold">LeetCode <span className="text-amber-500">Profile</span></h1>
-            <p className="text-white/80">AjmalAlgo • Rank: <span className="text-amber-500">556,299</span>
+            <p className="text-white/80">AjmalAlgo • Rank: <span className="text-amber-500">546,841</span>
             </p>
           </div>
 
