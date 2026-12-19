@@ -61,11 +61,11 @@ function Contact() {
       setEmail("");
       setMessage("");
     } catch (error) {
-      console.log("Error occured during form submission", error);
       if (error.response?.status === 400) {
         const messages = error.response.data.message;
         setErrors(error.response.data.message);
       }
+      setErrors([{ field: "submit", message: "An unexpected error occurred. Please try again later." }]);
     } finally {
       setLoading(false);
     }
@@ -121,7 +121,7 @@ function Contact() {
 
                   <div className="flex items-center justify-between">
                     <span className={`text-blue-500 text-2xl bg-blue-500/20 h-10 w-10 inline-flex items-center justify-center rounded-lg  group-hover:bg-white ${contact.iconColor} transition-colors duration-300`}>
-                      <Icon className={``}/>
+                      <Icon className={``} />
                     </span>
                     <span className="hidden group-hover:inline">
                       <RiSendPlaneFill className="text-blue-500 text-xl" />
@@ -233,6 +233,8 @@ function Contact() {
                 <span className="group-hover:text-black transition-transform duration-300">{loading ? "Sending..." : "Send Message"}</span>
                 <RiSendPlaneFill className="group-hover:text-black text-sm animate-pulse group-hover:translate-x-1.5 transition-transform duration-300" size={15} />
               </button>
+
+              <span className="text-red-400 text-[12px] font-medium">{errors.find((err) => err.field === "submit")?.message}</span>
 
             </form>
 
