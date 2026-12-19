@@ -56,7 +56,7 @@ const socialLinks = [
     icon: SiLeetcode
   },
   {
-    href: "https://ajmal-hussain.vercel.app",
+    href: "https://ajmalhussain.in",
     icon: LuGlobe
   },
 ]
