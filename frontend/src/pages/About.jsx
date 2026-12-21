@@ -228,7 +228,7 @@ function About() {
 
           <div className="flex-2">
             <h1 className="text-4xl font-bold">LeetCode <span className="text-amber-500">Profile</span></h1>
-            <p className="text-white/80">AjmalAlgo • Rank: <span className="text-amber-500">546,841</span>
+            <p className="text-white/80">AjmalAlgo • Rank: <span className="text-amber-500">540,038</span>
             </p>
           </div>
 
