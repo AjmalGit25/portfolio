@@ -40,22 +40,6 @@
   animation: fadeInBackground 3s ease-out forwards;
 }
 
-@keyframes fadeOutBackground {
-  from {
-    background-color: rgba(0, 0, 0, 0.8);
-    backdrop-filter: blur(10px);
-  }
-
-  to {
-    background-color: rgba(0, 0, 0, 0);
-    backdrop-filter: blur(0px);
-  }
-}
-
-.fade-out-background {
-  animation: fadeOutBackground 3s ease-out forwards;
-}
-
 @keyframes riseUp {
   from {
     opacity: 0;
@@ -72,6 +56,23 @@
   animation: riseUp 2s ease-in-out;
 }
 
+
+@keyframes fadeOutBackground {
+  from {
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(10px);
+  }
+
+  to {
+    background-color: rgba(0, 0, 0, 0);
+    backdrop-filter: blur(0px);
+  }
+}
+
+.fade-out-background {
+  animation: fadeOutBackground 1s ease-out forwards;
+}
+
 @keyframes fadeOut {
   from {
     opacity: 100%;
@@ -83,5 +84,5 @@
 }
 
 .fade-out{
-  animation: fadeOut 3s ease-in-out;
+  animation: fadeOut 1s ease-in-out;
 }

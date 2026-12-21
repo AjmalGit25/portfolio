@@ -9,7 +9,7 @@ export default function AchievementModal() {
 
   const handleClose = () => {
     setClosing(true);
-    const timer = setTimeout(() => setShowModal(false), 3000);
+    const timer = setTimeout(() => setShowModal(false), 1000);
     return () => clearTimeout(timer);
   };
 
