@@ -23,8 +23,8 @@ export default function Intro({ exit }) {
         {/* Upper Part */}
         <div className="flex items-center justify-between text-[10px] sm:text-base pb-36">
           <div className="flex items-center gap-2">
-            <span className="h-2 w-2 rounded-full bg-blue-500 animate-pulse"></span>
             <p className="text-blue-500 uppercase">Md Ajmal Hussain</p>
+            <span className="h-px w-15 bg-linear-to-r from-white to-transparent"></span>
           </div>
 
           <div className="flex items-center gap-2">
@@ -39,7 +39,7 @@ export default function Intro({ exit }) {
               src="./myFavicon.png" alt="Ajmal"
               className="h-12 sm:h-20 aspect-square object-cover bg-linear-to-t from-blue-500 to-black border rounded-full p-0.5 slideLeft"
             />
-            {welcome && <OneTimeTypewriter text="Welcome to my portfolio" speed={20} className={`text-xl sm:text-3xl`} />}
+            {welcome && <OneTimeTypewriter text="Welcome to my Portfolio" speed={20} className={`text-xl sm:text-3xl`} />}
           </div>
 
           {/* Linkedin */}
