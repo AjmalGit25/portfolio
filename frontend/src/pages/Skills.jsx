@@ -26,7 +26,7 @@ function Skills() {
   const skillTextClass = "text-sm md:text-base font-semibold text-white/90 group-hover:text-white transition-colors";
 
   return (
-    <div className="max-w-7xl sm:ml-20 md:ml-20 lg:ml-50  p-4 md:p-6">
+    <div className="max-w-7xl sm:ml-20 md:ml-20 lg:ml-50 p-4 md:p-6">
       <div className="mt-15 sm:mt-5">
         {/* Dash */}
         <div
@@ -35,7 +35,7 @@ function Skills() {
         </div>
 
         {/* Skills heading */}
-        <h1 className='text-5xl sm:text-7xl font-extrabold tracking-tight text-white mt-2 mb-15'>Skills</h1>
+        <h1 className='text-5xl sm:text-7xl font-black tracking-tight text-white mt-2 mb-15 font-geist'>Skills</h1>
       </div>
 
       {/* Stacks Container */}

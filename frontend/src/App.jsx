@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Outlet, useSearchParams } from "react-router-dom";
-import Sidebar from "./pages/Sidebar";
+import Sidebar from "../src/components/Sidebar.jsx";
 import { RiMenuUnfoldLine, RiMenuFoldLine, RiCloseLargeFill } from "react-icons/ri";
 import axios from "axios";
 import BACKEND_URL from "../config/api.js";

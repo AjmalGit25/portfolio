@@ -45,7 +45,7 @@ function Achievements() {
         </div>
 
         {/* Achievements heading */}
-        <h1 className='text-5xl sm:text-7xl font-extrabold tracking-tight text-white mt-2 mb-5'>Achievements</h1>
+        <h1 className='text-5xl sm:text-7xl font-black tracking-tight text-white mt-2 mb-5 font-geist'>Achievements</h1>
       </div>
 
       {/* Achievements paragraph */}

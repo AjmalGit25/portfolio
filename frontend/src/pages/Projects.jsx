@@ -162,7 +162,7 @@ function Projects() {
 
               {/* Title */}
               <div className="text-white">
-                <h1 className="text-3xl md:text-5xl font-black">{project.title}</h1>
+                <h1 className="text-3xl md:text-6xl font-black font-geist">{project.title}</h1>
               </div>
 
               {/* Date, Type, Status */}
@@ -281,7 +281,7 @@ function Projects() {
             </div>
 
             {/* Projects heading */}
-            <h1 className='text-5xl sm:text-7xl font-extrabold tracking-tight text-white mt-2 mb-5'>Projects</h1>
+            <h1 className='text-5xl sm:text-7xl font-black font-geist tracking-tight text-white mt-2 mb-5'>Projects</h1>
           </div>
 
           <p className="max-w-3xl text-white/60 mb-10 fade-left">
