@@ -1,15 +1,24 @@
 import Footer from "../components/Footer";
+import { Link } from "react-router-dom";
 
 function NotFound() {
   return (
-    <div className="h-100 flex items-center text-white justify-center gap-4">
-      <h1 className='p-2 pr-6 border-r border-blue-600 text-4xl font-bold'>404</h1>
-      <p className='text-sm'>This page could not be found.</p>
+    <div className="min-h-screen flex flex-col items-center justify-center gap-5">
+      <span className="text-5xl">😪</span>
+      <h1 className='text-9xl font-bold text-red-500 mb-5'>404</h1>
+      <p className="text-3xl font-medium text-white/80">Page Not Found</p>
+      <p className='text-[11px] sm:text-sm md:text-lg text-white/50'>Oops! The page you are looking for doesn't exist or has been moved.</p>
+
+      <Link to={`/`}
+        className="border border-blue-400 px-5 py-3 rounded-lg bg-blue-600 text-white font-medium hover:bg-white hover:text-blue-600"
+      >
+        Go to Home
+      </Link>
 
       {/* Footer */}
-      <div className="absolute bottom-5">
+      {/* <div className="absolute bottom-5">
         <Footer />
-      </div>
+      </div> */}
     </div>
   );
 }
