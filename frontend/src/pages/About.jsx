@@ -89,7 +89,7 @@ function About() {
       <div className="flex flex-col xl:flex-row items-center justify-center gap-10 mt-6">
         {/* Section 1: About Me */}
         <section className="flex-2">
-          <h1 className='text-5xl sm:text-7xl uppercase font-black text-white'>
+          <h1 className='text-4xl sm:text-7xl uppercase font-black font-geist text-white'>
             About <span className='text-blue-500'>Me</span>
           </h1>
 

@@ -17,7 +17,7 @@ function Experience() {
         </div>
 
         {/* Experience heading */}
-        <h1 className='text-5xl sm:text-7xl font-black font-geist tracking-tight text-white mt-2 mb-5'>Experience</h1>
+        <h1 className='text-4xl sm:text-7xl font-black font-geist tracking-tight text-white mt-2 mb-5'>Experience</h1>
       </div>
 
 

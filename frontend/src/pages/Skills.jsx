@@ -35,7 +35,7 @@ function Skills() {
         </div>
 
         {/* Skills heading */}
-        <h1 className='text-5xl sm:text-7xl font-black tracking-tight text-white mt-2 mb-15 font-geist'>Skills</h1>
+        <h1 className='text-4xl sm:text-7xl font-black tracking-tight text-white mt-2 mb-15 font-geist'>Skills</h1>
       </div>
 
       {/* Stacks Container */}

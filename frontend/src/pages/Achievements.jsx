@@ -45,7 +45,7 @@ function Achievements() {
         </div>
 
         {/* Achievements heading */}
-        <h1 className='text-5xl sm:text-7xl font-black tracking-tight text-white mt-2 mb-5 font-geist'>Achievements</h1>
+        <h1 className='text-4xl sm:text-7xl font-black tracking-tight text-white mt-2 mb-5 font-geist'>Achievements</h1>
       </div>
 
       {/* Achievements paragraph */}
@@ -156,7 +156,7 @@ function Achievements() {
                     <PiMedalFill />
                     <span>{selected.year}</span>
                   </div>
-                  <h2 className="text-3xl sm:text-5xl font-extrabold text-white">{selected.title}</h2>
+                  <h2 className="text-3xl sm:text-5xl font-extrabold font-geist text-white">{selected.title}</h2>
                   <div className="text-xl text-blue-500 font-bold flex flex-wrap items-center gap-2 mb-10">
                     <LuGraduationCap />
                     <span>{selected.platform}</span>
@@ -170,7 +170,7 @@ function Achievements() {
                       href={selected.verifyUrl}
                       target="_blank"
                       className="quick-glow group flex items-center gap-4 justify-center text-black font-extrabold uppercase tracking-wider p-5 bg-blue-400 rounded-xl hover:bg-white hover:shadow-[0_0_20px_rgba(0,100,255,0.8)] transition-all duration-100 delay-100 md:w-fit">
-                      <span>Verify Certificate</span>
+                      <span className="font-geist">Verify Certificate</span>
                       <FiExternalLink className="group-hover:translate-x-0.5 duration-200 transition-transform" />
                     </a>
                   )}
