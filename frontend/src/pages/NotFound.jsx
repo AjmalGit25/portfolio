@@ -14,11 +14,6 @@ function NotFound() {
       >
         Go to Home
       </Link>
-
-      {/* Footer */}
-      {/* <div className="absolute bottom-5">
-        <Footer />
-      </div> */}
     </div>
   );
 }
