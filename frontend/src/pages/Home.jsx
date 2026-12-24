@@ -62,11 +62,11 @@ function Home() {
 
           {/* Hire & Projects*/}
           <div className="flex items-center gap-5 text-[.7em] md:text-xs text-center uppercase tracking-[.3em] mt-5 fade-down">
-            <Link to="/contact" className="quick-glow bg-blue-300 px-4 py-2 rounded-full hover:bg-blue-400 hover:text-white transition-colors duration-200">
+            <Link to="/contact" className="quick-glow bg-blue-300 px-4 py-2 border border-blue-300/50 rounded-full hover:bg-blue-400 hover:text-white transition-colors duration-200">
               <span>Hire Me &rarr;</span>
             </Link>
 
-            <Link to="/projects" className="shine-effect text-white/60 hover:text-white px-4 py-2 rounded-full border border-blue-300/50 hover:border-blue-300 transition-colors duration-200">
+            <Link to="/projects" className="shine-effect text-white/60 hover:text-white px-4 py-2 border border-blue-300/50 rounded-full hover:border-blue-300 transition-colors duration-200">
               <span>View Projects</span>
             </Link>
           </div>
