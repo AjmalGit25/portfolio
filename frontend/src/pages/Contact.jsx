@@ -95,7 +95,7 @@ function Contact() {
       </h1>
 
       <main className='flex flex-col min-[1300px]:flex-row gap-15 my-10'>
-        {/* Section 1: Email, Phone, Location */}
+        {/* Section 1: Email, Phone, Location ================================= */}
         <section className='w-full space-y-6'>
           <p className="text-white/70">
             Have a question, opportunity, or idea in mind? I'm always open to meaningful conversations and exciting collaborations. Feel free to reach out through email, phone, or by filling out the contact form below. I'll make sure to respond as soon as possible and look forward to connect with you!
@@ -111,11 +111,13 @@ function Contact() {
                 <a
                   key={idx}
                   href={contact.href}
-                  className="shine-effect flex flex-col p-5 border border-blue-500/30 rounded-xl bg-blue-500/10 hover:border-blue-500/70 hover:bg-blue-500/30 hover:-translate-y-2 transition-all duration-300 space-y-2 group">
+                  target="_blank"
+                  
+                  className="shine-effect flex flex-col p-5 border border-blue-500/30 rounded-xl bg-blue-500/10 hover:border-blue-500/70 hover:bg-blue-500/30 hover:-translate-y-2 hover:shadow-2xl active:scale-95 transition-all duration-300 space-y-2 group">
 
                   <div className="flex items-center justify-between">
                     <span className={`text-blue-500 text-2xl bg-blue-500/20 h-10 w-10 inline-flex items-center justify-center rounded-lg  group-hover:bg-white ${contact.iconColor} transition-colors duration-300`}>
-                      <Icon className={``} />
+                      <Icon />
                     </span>
                     <span className="hidden group-hover:inline">
                       <RiSendPlaneFill className="text-blue-500 text-xl" />
@@ -158,7 +160,7 @@ function Contact() {
           </div>
         </section>
 
-        {/* Section 2 */}
+        {/* Section 2: Form Container =========================== */}
         <section className='w-full fade-right'>
 
           {/* Form Container */}
