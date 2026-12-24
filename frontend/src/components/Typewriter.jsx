@@ -39,7 +39,7 @@ export default function Typewriter({ words = [], speed = 150, className = "" }) 
   return (
     <p className={className}>
       {text}
-      <span className={`${className} animate-ping`}>|</span>
+      <span className={`font-normal text-white animate-pulse`}>|</span>
     </p>
   );
 }
