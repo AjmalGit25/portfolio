@@ -9,9 +9,9 @@ function Contact() {
   const [loading, setLoading] = useState(false);
 
   // Form fields
-  const [fullName, setFullName] = useState("");
-  const [email, setEmail] = useState("");
-  const [message, setMessage] = useState("");
+  const [formData, setFormData] = useState({ fullName: "", email: "", message: "" });
+
+  const handleChange = (e) => setFormData({ ...formData, [e.target.name]: e.target.value });
 
   // Form Validation Errors
   const [errors, setErrors] = useState([]);
@@ -42,24 +42,15 @@ function Contact() {
   const handleFormSubmit = async (e) => {
     e.preventDefault();
 
-    const formData = {
-      fullName,
-      email,
-      message
-    }
-
     try {
       setLoading(true);
       // await axios.post("https://formspree.io/f/xkokwyvp", formData);     // Earlier Formpsree API
       const sentRes = await axios.post(`${BACKEND_URL}/api/v1/email`, formData);
 
-      setSubmittedData({ fullName, email, message });
+      setSubmittedData(formData);
       setEmailSent(sentRes.data.response.id);
-
+      setFormData({ fullName: "", email: "", message: "" });
       setErrors([]);
-      setFullName("");
-      setEmail("");
-      setMessage("");
     } catch (error) {
       if (error.response?.status === 400) {
         setErrors(error.response.data.message);
@@ -84,6 +75,8 @@ function Contact() {
       document.body.style.overflow = "";
     };
   }, [emailSent]);
+
+  const inputClass = `border bg-blue-400/10 rounded-xl p-2 px-3 w-full outline-none focus:border-blue-500 transition duration-300 placeholder-white/50 text-white`;
 
   return (
     <div className='max-w-7xl sm:ml-20 md:ml-20 lg:ml-50 p-4 md:p-6 overflow-x-hidden'>
@@ -187,39 +180,45 @@ function Contact() {
                 <div className="space-y-1">
                   <label htmlFor="fullName" className="text-white/80 font-medium block">Your Name</label>
                   <input
-                    type="text" placeholder="John Doe" name="fullName" required
-                    onChange={(e) => setFullName(e.target.value)}
-                    value={fullName}
-                    className="border border-blue-500/40 bg-blue-400/10 rounded-xl p-2 px-3 w-full outline-none focus:border-blue-500 transition duration-300 placeholder:text-white/40 text-white"
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    value={formData.fullName}
+                    required
+                    onChange={handleChange}
+                    placeholder="John Doe"
+                    className={`${inputClass} ${errors.find((err) => err.field === "fullName")? 'border-red-400' : 'border-blue-500/40'}`}
                   />
                   <span className="text-red-400 text-[12px] font-medium">{errors.find((err) => err.field === "fullName")?.message}</span>
                 </div>
                 <div className="space-y-1">
                   <label htmlFor="email" className="text-white/80 font-medium block">Email Address</label>
                   <input
-                    type="email" placeholder="john@example.com" name="email" required
-                    onChange={(e) => setEmail(e.target.value)}
-                    value={email}
-                    className="border border-blue-500/40 bg-blue-400/10 rounded-xl p-2 px-3 w-full outline-none focus:border-blue-500 transition duration-300 placeholder:text-white/40 text-white"
+                    type="email"
+                    id="email"
+                    name="email"
+                    value={formData.email}
+                    required
+                    onChange={handleChange}
+                    placeholder="john@example.com"
+                    className={`${inputClass} ${errors.find((err) => err.field === "email")? 'border-red-400' : 'border-blue-500/40'}`}
                   />
                   <span className="text-red-400 text-[12px] font-medium">{errors.find((err) => err.field === "email")?.message}</span>
                 </div>
               </div>
 
-              {/* Subject */}
-              {/* <div className="space-y-1">
-                <label htmlFor="subject" className="text-white/80 font-medium block">Subject</label>
-                <input type="text" placeholder="How can I help you?" name="subject" required
-                  className="border border-blue-500/40 bg-blue-400/10 rounded-xl p-2 px-3 w-full outline-none focus:border-blue-500 transition duration-300 placeholder:text-gray-500 text-black" />
-              </div> */}
-
               {/* Your Message */}
               <div className="space-y-1">
                 <label htmlFor="message" className="text-white/80 font-medium block">Your Message</label>
-                <textarea placeholder="Your message..." name="message" rows="5" required
-                  onChange={(e) => setMessage(e.target.value)}
-                  value={message}
-                  className="border border-blue-500/40 bg-blue-400/10 rounded-xl p-2 px-3 w-full outline-none focus:border-blue-500 transition duration-300 placeholder:text-white/40 text-white"
+                <textarea
+                  id="message"
+                  name="message"
+                  value={formData.message}
+                  required
+                  onChange={handleChange}
+                  placeholder="Your message..."
+                  rows={5}
+                  className={`${inputClass} ${errors.find((err) => err.field === "message")? 'border-red-400' : 'border-blue-500/40'}`}
                 />
                 <span className="text-red-400 text-[12px] font-medium">{errors.find((err) => err.field === "message")?.message}</span>
               </div>
