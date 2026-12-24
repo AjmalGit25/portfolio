@@ -24,7 +24,7 @@ export default function Intro({ exit }) {
         <div className="flex items-center justify-between text-[10px] sm:text-base pb-36">
           <div className="flex items-center gap-2">
             <p className="text-blue-500 uppercase">Md Ajmal Hussain</p>
-            <span className="h-px w-15 bg-linear-to-r from-white to-transparent"></span>
+            <span className="h-px w-10 bg-linear-to-r from-white to-transparent"></span>
           </div>
 
           <div className="flex items-center gap-2">
