@@ -62,10 +62,11 @@ function Contact() {
       setMessage("");
     } catch (error) {
       if (error.response?.status === 400) {
-        const messages = error.response.data.message;
         setErrors(error.response.data.message);
       }
-      setErrors([{ field: "submit", message: "An unexpected error occurred. Please try again later." }]);
+      else if (error.response?.status === 500) {
+        setErrors([{ field: "submit", message: "Server error occurred. Please try again later." }]);
+      }
     } finally {
       setLoading(false);
     }
