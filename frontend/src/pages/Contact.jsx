@@ -98,7 +98,7 @@ function Contact() {
         {/* Section 1: Email, Phone, Location ================================= */}
         <section className='w-full space-y-6'>
           <p className="text-white/70">
-            Have a question, opportunity, or idea in mind? I'm always open to meaningful conversations and exciting collaborations. Feel free to reach out through email, phone, or by filling out the contact form below. I'll make sure to respond as soon as possible and look forward to connect with you!
+            Have a project, opportunity, or idea in mind? I'm always open to meaningful conversations and exciting collaborations. Feel free to reach out through email, phone, or by filling out the contact form below. I'll make sure to respond as soon as possible and look forward to connect with you!
           </p>
 
           {/* -------------------- Contacts -------------------- */}
@@ -112,7 +112,7 @@ function Contact() {
                   key={idx}
                   href={contact.href}
                   target="_blank"
-                  
+
                   className="shine-effect flex flex-col p-5 border border-blue-500/30 rounded-xl bg-blue-500/10 hover:border-blue-500/70 hover:bg-blue-500/30 hover:-translate-y-2 hover:shadow-2xl active:scale-95 transition-all duration-300 space-y-2 group">
 
                   <div className="flex items-center justify-between">
@@ -165,7 +165,7 @@ function Contact() {
 
           {/* Form Container */}
           <div className="relative overflow-hidden bg-blue-800/20 border border-blue-500/40 rounded-xl hover:border-blue-500/80 shadow-[0_0_5px_rgba(10,10,70,0.5)] transition-colors duration-200">
-            <div className="space-y-2 p-5 border-b border-blue-500/40">
+            <div className="space-y-2 p-5">
               <h3 className="text-2xl font-bold">
                 <span className="text-white">Let's </span>
                 <span className="text-blue-500">Work Together</span>
@@ -189,7 +189,7 @@ function Contact() {
                     required
                     onChange={handleChange}
                     placeholder="John Doe"
-                    className={`${inputClass} ${errors.find((err) => err.field === "fullName")? 'border-red-400' : 'border-blue-500/40'}`}
+                    className={`${inputClass} ${errors.find((err) => err.field === "fullName") ? 'border-red-400' : 'border-blue-500/40'}`}
                   />
                   <span className="text-red-400 text-[12px] font-medium">{errors.find((err) => err.field === "fullName")?.message}</span>
                 </div>
@@ -203,7 +203,7 @@ function Contact() {
                     required
                     onChange={handleChange}
                     placeholder="john@example.com"
-                    className={`${inputClass} ${errors.find((err) => err.field === "email")? 'border-red-400' : 'border-blue-500/40'}`}
+                    className={`${inputClass} ${errors.find((err) => err.field === "email") ? 'border-red-400' : 'border-blue-500/40'}`}
                   />
                   <span className="text-red-400 text-[12px] font-medium">{errors.find((err) => err.field === "email")?.message}</span>
                 </div>
@@ -220,7 +220,7 @@ function Contact() {
                   onChange={handleChange}
                   placeholder="Your message..."
                   rows={5}
-                  className={`${inputClass} ${errors.find((err) => err.field === "message")? 'border-red-400' : 'border-blue-500/40'}`}
+                  className={`${inputClass} ${errors.find((err) => err.field === "message") ? 'border-red-400' : 'border-blue-500/40'}`}
                 />
                 <span className="text-red-400 text-[12px] font-medium">{errors.find((err) => err.field === "message")?.message}</span>
               </div>
@@ -232,8 +232,12 @@ function Contact() {
               <button type="submit" disabled={loading}
                 className={`flex items-center justify-center gap-3 text-white bg-blue-500 font-medium p-2.5 px-5 w-full rounded-xl shadow-md hover:bg-white transition-colors duration-200 group active:scale-98 ${loading ? "cursor-not-allowed opacity-80" : "cursor-pointer"}`}
               >
-                <span className="group-hover:text-black transition-transform duration-300">{loading ? "Sending..." : "Send Message"}</span>
-                <RiSendPlaneFill className="group-hover:text-black text-sm animate-pulse group-hover:translate-x-1.5 transition-transform duration-300" size={15} />
+                {loading ? <span className="text-black">Sending Your Message...</span> : (
+                  <>
+                    <span className="group-hover:text-black">Send Message</span>
+                    <RiSendPlaneFill className="group-hover:text-black text-sm animate-pulse group-hover:translate-x-1.5" size={15} />
+                  </>
+                )}
               </button>
 
               <span className="text-red-400 text-[12px] font-medium">{errors.find((err) => err.field === "submit")?.message}</span>
@@ -241,7 +245,7 @@ function Contact() {
             </form>
 
             {/* Lower Part */}
-            <div className="px-5 py-3 border-t border-blue-500/40 space-y-1">
+            <div className="px-5 py-3 space-y-1">
               <p className="text-white/80 text-xs sm:text-sm text-center">
                 This message will be submitted through <strong className="text-blue-500">Ajmal Hussain's Portfolio</strong>
               </p>
