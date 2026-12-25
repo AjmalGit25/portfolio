@@ -2,13 +2,15 @@ import { useState, useEffect } from "react";
 import Footer from "../components/Footer.jsx";
 import projects from '../data/projects.js';
 import {
-  FaArrowLeft, FaArrowRight, FaChevronLeft, FaChevronRight, FaRegClock, FaUserCog, FaGithub
+  FaArrowLeft, FaArrowRight, FaChevronLeft, FaChevronRight, FaRegClock, FaUserCog, FaGithub 
 } from "react-icons/fa";
 import { FiExternalLink } from "react-icons/fi";
 import { LuUserCog } from "react-icons/lu";
-import { RiCalendarLine } from "react-icons/ri";
+import { RiCalendarLine, RiVerifiedBadgeFill } from "react-icons/ri";
+import { HiCode } from "react-icons/hi";
 import { Link } from "react-router-dom";
 import ScrollToTop from "../components/ScrollToTop.jsx";
+import Markdown from "react-markdown";
 
 import SEO from "../components/SEO.jsx";
 
@@ -140,7 +142,7 @@ function Projects() {
       {/* Selected Project (Modal) ===================================== */}
       {selected ? (
         <div
-          className={`${closing ? "fade-zoomOut" : "fade-zoomIn"} pt-15 sm:pt-0`}
+          className={`${closing ? "fade-zoomOut" : "fade-zoomIn"} py-15 sm:pt-0 font-geist`}
           onAnimationEnd={() => {
             if (closing) {
               setSelected(null);
@@ -170,7 +172,7 @@ function Projects() {
 
               {/* Title */}
               <div className="text-white">
-                <h1 className="text-3xl md:text-6xl font-black font-geist">{project.title}</h1>
+                <h1 className="text-3xl md:text-6xl font-black">{project.title}</h1>
               </div>
 
               {/* Date, Type, Status */}
@@ -193,17 +195,18 @@ function Projects() {
 
               {/* Description */}
               <div className="space-y-3">
-                <h3 className="text-xl md:text-2xl font-bold">Project Overview</h3>
+                <h3 className="text-xl md:text-3xl font-bold">Project Overview</h3>
                 <p className="text-white/80 whitespace-pre-line">{project.description}</p>
               </div>
 
               {/* Features */}
               <div className="space-y-3">
-                <h3 className="text-xl md:text-2xl font-bold">Key Features</h3>
+                <h3 className="text-xl md:text-3xl font-bold">Key Features</h3>
                 <ul className="text-white/80 grid grid-cols-1 md:grid-cols-2 gap-2 pl-6">
                   {project.features.map((feature, index) => (
                     <li className="flex items-center gap-2">
-                      <span className='h-1.5 w-1.5 rounded-full bg-blue-500 shrink-0'></span>
+                      {/* <span className='h-1.5 w-1.5 rounded-full bg-blue-500 shrink-0'></span> */}
+                      <RiVerifiedBadgeFill className="shrink-0 text-blue-300" />
                       <span>{feature}</span>
                     </li>
                   ))}
@@ -212,14 +215,21 @@ function Projects() {
 
               {/* Challenges & Solutions */}
               <div className="space-y-3">
-                <h3 className="text-xl md:text-2xl font-bold">Challenges & Solutions</h3>
+                <h3 className="text-xl md:text-3xl font-bold">Challenges & Solutions</h3>
                 <p className="text-white/80">{project.challengesAndSolutions}</p>
               </div>
 
               {/* Technical Architecture */}
               <div className="space-y-3">
-                <h3 className="text-xl md:text-2xl font-bold">Technical Architecture</h3>
-                <p className="text-white/80">{project.technicalArchitecture}</p>
+                <h3 className="text-xl md:text-3xl font-bold">Technical Architecture</h3>
+                {project.technicalArchitecture.split("\n").map((line, index) => (
+                  <div key={index} className="flex items-center gap-2">
+                    <HiCode className="shrink-0 text-blue-300" />
+                    <p className="text-white/80 whitespace-pre-line">
+                      <Markdown>{line}</Markdown>
+                    </p>
+                  </div>
+                ))}
               </div>
             </div>
 
@@ -227,7 +237,7 @@ function Projects() {
             <div className="text-white space-y-6 lg:sticky lg:top-15 lg:self-start">
               {/* Technologies (Tags) */}
               <div className="border border-blue-500/60 bg-blue-950/50 rounded-xl p-5">
-                <h3 className="text-lg md:text-2xl font-bold mb-6">Technologies</h3>
+                <h3 className="text-lg md:text-3xl font-bold mb-6">Technologies</h3>
                 <div className="flex flex-wrap gap-2">
                   {project.tags.map((tag, index) => (
                     <span
@@ -240,7 +250,7 @@ function Projects() {
 
               {/* Project Links */}
               <div className="border border-blue-500/60 bg-blue-950/50 rounded-xl p-5">
-                <h3 className="text-lg md:text-2xl font-bold mb-6">Project Links</h3>
+                <h3 className="text-lg md:text-3xl font-bold mb-6">Project Links</h3>
                 <div className="flex flex-col gap-4 text-sm font-medium text-white/80">
                   {project.liveUrl !== "#" && (
                     <a
@@ -263,7 +273,7 @@ function Projects() {
 
               {/* Highlights */}
               <div className="border border-blue-500/60 bg-blue-950/50 rounded-xl p-5">
-                <h3 className="text-lg md:text-2xl font-bold mb-6">Key Highlights</h3>
+                <h3 className="text-lg md:text-3xl font-bold mb-6">Key Highlights</h3>
                 <ul className="space-y-3">
                   {project.highlights.map((highlight, index) => (
                     <li
