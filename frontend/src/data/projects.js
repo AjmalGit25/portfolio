@@ -20,7 +20,7 @@ import loop3 from "../assets/projects/loop/loop3.jpg";
 const projects = [
   {
     id: 4,
-    title: "Project LOOP — AI Customer Feedback Intelligence Platform",
+    title: "LOOP — AI Customer Feedback Intelligence",
 
     description:
       "Project LOOP is an AI-powered customer feedback intelligence platform that enables businesses to collect, organize, and analyze customer feedback from multiple channels in one centralized system. Leveraging advanced AI capabilities, it automatically classifies sentiment, identifies recurring themes, detects emerging trends, and generates actionable insights to help organizations understand customer needs more effectively.\n\nBuilt as a secure, multi-tenant SaaS application, the platform features role-based access control, interactive analytics dashboards, AI-powered question answering, and automated Voice-of-Customer reports. Project LOOP empowers product, support, and leadership teams to make faster, data-driven decisions by transforming raw customer feedback into meaningful business intelligence.",
@@ -37,8 +37,6 @@ const projects = [
       "React",
       "Tailwind CSS",
       "Node.js",
-      "Express.js",
-      "MongoDB",
       "Zod",
       "Recharts",
       "Vercel"
@@ -62,25 +60,28 @@ const projects = [
       "Multi-tenant workspace and organization management",
       "User authentication and role-based access control",
       "Customer feedback collection and centralized management",
-      "AI-powered sentiment classification",
-      "Automatic feedback theme clustering",
-      "Trend analysis and emerging issue detection",
+      "AI-powered sentiment classification & feedback theme clustering",
       "Interactive analytics and feedback dashboards",
       "Semantic search using embeddings",
       "AI-powered question answering with grounded feedback retrieval",
       "Automated Voice-of-Customer report generation",
       "Feedback ingestion and data processing pipeline",
-      "Responsive interface built with React and Tailwind CSS"
     ],
 
     challengesAndSolutions:
       "One of the main challenges was transforming large amounts of unstructured customer feedback into useful and reliable insights. I addressed this by building an AI-powered processing pipeline for sentiment classification, theme identification, trend detection, and semantic retrieval. Another challenge was ensuring that AI-generated answers remained grounded in the actual feedback data, which was handled through embedding-based retrieval before generating responses. I also implemented multi-tenant data isolation and role-based access control to ensure that users could securely access only the data belonging to their organization.",
 
-    technicalArchitecture:
-      "Project LOOP follows a full-stack SaaS architecture with React and Vite on the frontend and Node.js with Express.js on the backend. MongoDB is used for persistent storage of organizations, users, feedback, themes, analytics, and generated reports. JWT-based authentication and role-based authorization secure the application and maintain tenant-level data isolation. The AI pipeline processes incoming feedback for sentiment, theme, and trend analysis, while embeddings enable semantic retrieval for the AI question-answering system. Automated Voice-of-Customer reports are generated from pre-computed analytics and AI-generated narratives. The frontend is deployed on Vercel and the backend is hosted on Render."
+    technicalArchitecture: [
+      "**Tech stack:** Next.js, TypeScript, Tailwind CSS",
+      "**Database:** PostgreSQL",
+      "**ORM:** Prisma ORM",
+      "**Authentication & security:** NextAuth.js, role-based access control, and tenant-level data isolation",
+      "**AI capabilities:** Claude-powered feedback classification, theme and trend identification, grounded question answering, and Voice-of-Customer reports; semantic retrieval provides relevant feedback context",
+      "**Deployment:** Vercel",
+    ].join("\n"),
   },
   {
-    id: 2,
+    id: 3,
     title: "EasyLayzee",
 
     description:
@@ -96,10 +97,12 @@ const projects = [
       "Express.js",
       "MongoDB",
       "JWT Authentication",
+      "Zod",
       "REST API",
       "Axios",
       "Multer",
       "Cloudinary",
+      "Razorpay",
       "Swiper",
       "Render",
       "Vercel"
@@ -121,22 +124,28 @@ const projects = [
 
     features: [
       "Role-based user and admin authentication",
-      "JWT authentication with secure HttpOnly cookies",
       "Order placement and order history",
       "Admin product, order, and user management",
       "Interactive product carousel using Swiper",
       "Real-time toast notifications for user feedback",
-      "RESTful API integration using Axios"
     ],
 
     challengesAndSolutions:
       "Developing separate user and admin workflows while maintaining a clean project structure was one of the primary challenges. I implemented dedicated React Context providers for authentication and state management, adopted secure JWT authentication with HttpOnly cookies, and designed reusable components to reduce duplication. Building responsive layouts, handling asynchronous API requests, and synchronizing frontend state with backend data helped strengthen my understanding of full-stack application development and scalable React architecture.",
 
-    technicalArchitecture:
-      "Built using the MERN stack with React and Vite for the frontend, Express.js and Node.js for the backend, and MongoDB for data persistence. The application follows a RESTful API architecture and uses JWT-based authentication stored in HttpOnly cookies for enhanced security. Tailwind CSS provides a responsive, utility-first UI, while Axios manages API communication. Images are stored using Cloudinary, with the frontend deployed on Vercel and the backend deployed on Render."
+    technicalArchitecture: [
+      "**Tech stack:** MERN (React, Vite, Node.js, and Express.js)",
+      "**UI:** Tailwind CSS and Swiper",
+      "**Database:** MongoDB",
+      "**API:** RESTful architecture; Axios handles frontend API communication",
+      "**Authentication & security:** JWT authentication with HttpOnly cookies",
+      "**Media storage:** Cloudinary",
+      "**Payments:** Razorpay",
+      "**Deployment:** Vercel (frontend) and Render (backend)",
+    ].join("\n"),
   },
   {
-    id: 3,
+    id: 2,
     title: "SkillHarbor",
 
     description:
@@ -190,8 +199,15 @@ const projects = [
     challengesAndSolutions:
       "One of the primary challenges was implementing authentication and role-based access for both users and administrators without using React Context. I managed authentication state using JWT tokens stored in LocalStorage and protected frontend routes based on user roles. Building CRUD operations for course management, integrating Stripe payments, and coordinating frontend and backend communication helped strengthen my understanding of full-stack application development.",
 
-    technicalArchitecture:
-      "Built with the MERN stack using React and Vite for the frontend, Express.js and Node.js for the backend, and MongoDB for persistent data storage. JWT-based authentication is implemented using LocalStorage, while Tailwind CSS provides a responsive user interface. Stripe handles secure payment processing, with the frontend deployed on Vercel and the backend hosted on Render."
+    technicalArchitecture: [
+      "**Tech stack:** MERN (React, Vite, Node.js, and Express.js)",
+      "**UI:** Tailwind CSS and Swiper",
+      "**Database:** MongoDB",
+      "**Authentication:** JWT tokens stored in LocalStorage",
+      "**Media storage:** Cloudinary",
+      "**Payments:** Stripe",
+      "**Deployment:** Vercel (frontend) and Render (backend)",
+    ].join("\n"),
   },
   {
     id: 1,
@@ -249,8 +265,15 @@ const projects = [
     challengesAndSolutions:
       "Maintaining responsiveness across different screen sizes was one of the major challenges, which I addressed using Tailwind CSS utility classes and responsive design practices. Tracking unique visitors was another challenge, so I implemented device-based unique IDs and stored visitor records in MongoDB. Currently, improving chatbot response speed remains an ongoing focus, with RAG implementation being explored to improve response efficiency and relevance.",
 
-    technicalArchitecture:
-      "Built as a full-stack MERN application with React and Vite on the frontend and Node.js, Express.js, and MongoDB on the backend. The application follows a component-based architecture with reusable UI components, client-side routing, responsive Tailwind CSS styling, and custom CSS for theme management & animations. The backend provides REST APIs for features such as visitor analytics, contact functionality, and the AI-powered chatbot, with MongoDB used for persistent data storage. The chatbot integrates an LLM API for intelligent responses, while additional services support visitor metadata, email notifications, and analytics. The application is deployed using Vercel for the frontend and Render for backend services, with SEO enhancements including optimized metadata, sitemap generation, and Google Search Console integration."
+    technicalArchitecture: [
+      "**Tech stack:** MERN (React, Vite, Node.js, and Express.js)",
+      "**Database:** MongoDB",
+      "**API**: RESTful architecture; Axios handles frontend API communication",
+      "**AI:** LLM API integration for intelligent chatbot responses",
+      "**Supporting services:** Visitor metadata, email notifications, and analytics",
+      "**Deployment:** Vercel (frontend) and Render (backend)",
+      "**SEO:** Optimized metadata, sitemap generation, and Google Search Console integration",
+    ].join("\n"),
   }
 ];
 
