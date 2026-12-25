@@ -6,6 +6,7 @@ import Progress from "../Progress";
 import "../../App.css";
 import { FaLinkedinIn, FaGithub } from "react-icons/fa";
 import { SiLeetcode } from "react-icons/si";
+import { GiShutRose } from "react-icons/gi";
 
 export default function Intro({ exit }) {
   const [welcome, setWelcome] = useState(false);
@@ -23,12 +24,13 @@ export default function Intro({ exit }) {
         {/* Upper Part */}
         <div className="flex items-center justify-between text-[10px] sm:text-base pb-36">
           <div className="flex items-center gap-2">
-            <p className="text-blue-500 uppercase">Md Ajmal Hussain</p>
+            <p className="text-blue-500 font-semibold font-geist uppercase">Md Ajmal Hussain</p>
             <span className="h-px w-10 bg-linear-to-r from-white to-transparent"></span>
           </div>
 
           <div className="flex items-center gap-2">
-            <p className="text-white/80 uppercase">Full Stack & AI Enthusiast</p>
+            <p className="text-white/80 font-thin uppercase tracking-widest">Full Stack & AI Enthusiast</p>
+            <span className="text-green-500"><GiShutRose/></span>
           </div>
         </div>
 
@@ -97,7 +99,7 @@ export default function Intro({ exit }) {
 
           <div className="flex flex-col gap-1">
             <span className="text-white/80 uppercase text-[10px] tracking-wider">Progress</span>
-            <span className="text-5xl sm:text-7xl xl:text-9xl uppercase ">Home</span>
+            <span className="text-5xl sm:text-7xl xl:text-9xl uppercase">Home</span>
           </div>
         </div>
       </div>
