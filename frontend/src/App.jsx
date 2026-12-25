@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Outlet, useSearchParams } from "react-router-dom";
+import { Outlet, useLocation, useSearchParams } from "react-router-dom";
 import Sidebar from "../src/components/Sidebar.jsx";
 import { RiMenuUnfoldLine, RiMenuFoldLine, RiCloseLargeFill } from "react-icons/ri";
 import axios from "axios";
@@ -8,14 +8,31 @@ import AIChatbot from "./components/AIChatbot/AIChatbot.jsx";
 import Intro from "./components/Intro/Intro.jsx";
 import AchievementModal from "./components/AchievementModal/AchievementModal.jsx";
 
+const pageNames = {
+  "/": "Home",
+  "/about": "About",
+  "/skills": "Skills",
+  "/experience": "Experience",
+  "/education": "Education",
+  "/projects": "Projects",
+  "/github": "Github",
+  "/achievements": "Achievements",
+  "/contact": "Contact",
+};
+
 function App() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const { pathname } = useLocation();
   const [searchParams] = useSearchParams();
   const [showIntro, setShowIntro] = useState(false);
   const [introExit, setIntroExit] = useState(false);
+  const normalizedPath = pathname.toLowerCase().replace(/\/+$/, "") || "/";
+  const pageName = pageNames[normalizedPath] || "Not Found";
 
 
-  // ================== Intro Page Showing mechanism ===================
+  // =====================================
+  // Intro Page Showing mechanism
+  // =====================================
 
   // Set Session Storage to show the intro page only once per session
   useEffect(() => {
@@ -42,11 +59,13 @@ function App() {
     return () => clearTimeout(timer);
   }, [showIntro]);
 
-  // ================= Count Unique Visitors mechanism ==================
+
+  // ===================================
+  // Count Unique Visitors mechanism
+  // ===================================
 
   // Check for referral or UTM source in the URL
-  const source = searchParams.get("ref") || searchParams.get("utm_source")
-  console.log("Referral or UTM Source:", source);
+  const source = searchParams.get("ref") || searchParams.get("utm_source");
 
   // Generate Unique Visitor Id
   const generateVisitorId = () => {
@@ -71,7 +90,9 @@ function App() {
 
 
 
-  // ================= Achievement Modal mechanism ==================
+  // ===================================
+  // Achievement Modal mechanism 
+  // ===================================
   const [showModal, setShowModal] = useState(false);
 
   // Show the Achievement Modal after 5 seconds
@@ -93,7 +114,7 @@ function App() {
     <>
       {/* ============ Intro Page ============ */}
       {showIntro && (
-        <Intro exit={introExit} />
+        <Intro exit={introExit} pageName={pageName} />
       )}
 
       {/* ============ Achievement Modal ============ */}
