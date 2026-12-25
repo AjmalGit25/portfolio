@@ -5,6 +5,8 @@ import axios from "axios";
 import BACKEND_URL from "../../config/api.js";
 import { contactData, socialLinks } from "../data/contact.js";
 
+import SEO from "../components/SEO.jsx";
+
 function Contact() {
   const [loading, setLoading] = useState(false);
 
@@ -80,6 +82,12 @@ function Contact() {
 
   return (
     <div className='max-w-7xl sm:ml-20 md:ml-20 lg:ml-50 p-4 md:p-6 overflow-x-hidden'>
+
+      <SEO
+        title="Contact | Ajmal Hussain"
+        description="Ajmal Hussain is always open to meaningful conversations and exciting collaborations. Feel free to get in touch via email, phone, or the contact form."
+        path="/contact"
+      />
 
       {/* Lead Heading */}
       <div className='inline-flex items-center gap-3 text-[7px] sm:text-[11px] uppercase tracking-[0.4em] text-white/60 mt-15 sm:mt-5'>

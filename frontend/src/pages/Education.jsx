@@ -2,10 +2,18 @@ import { GoPerson } from "react-icons/go";
 import { FaUniversity, FaGraduationCap } from "react-icons/fa";
 import { FiCalendar } from "react-icons/fi";
 import { SiTicktick } from "react-icons/si";
+import SEO from "../components/SEO";
 
 function Education() {
   return (
     <div className="max-w-7xl sm:ml-20 md:ml-20 lg:ml-50  p-4 md:p-6">
+
+      <SEO
+        title="Education | Ajmal Hussain"
+        description="Explore Ajmal Hussain's educational background, academic journey, qualifications, and activities that support his growth as a software developer."
+        path="/education"
+      />
+
       <div className="mt-15 sm:mt-5">
         {/* Dash */}
         <div

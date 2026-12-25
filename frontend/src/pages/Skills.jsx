@@ -2,6 +2,8 @@ import { useEffect } from "react";
 import Footer from "../components/Footer.jsx";
 import { coreStack, cloudAndDevOps, coreTools, familiarSkills, exploringSkills } from "../data/skills.js";
 
+import SEO from "../components/SEO.jsx";
+
 function Skills() {
   // Scroll Reveal Animation
   useEffect(() => {
@@ -27,6 +29,13 @@ function Skills() {
 
   return (
     <div className="max-w-7xl sm:ml-20 md:ml-20 lg:ml-50 p-4 md:p-6">
+
+      <SEO
+        title="Technical Skills | Ajmal Hussain"
+        description="Explore Ajmal Hussain's technical skills in JavaScript, React, Node.js, Express, MongoDB, and full-stack web development."
+        path="/skills"
+      />
+
       <div className="mt-15 sm:mt-5">
         {/* Dash */}
         <div

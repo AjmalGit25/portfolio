@@ -10,6 +10,8 @@ import BACKEND_URL from "../../config/api.js";
 import Counter from "../components/Counter.jsx";
 import { leetCodeUIs, codingPlatforms, socialPlatforms, technicalExpertise } from "../data/about.js";
 
+import SEO from "../components/SEO.jsx";
+
 function About() {
   // Page starts from the top
   // useEffect(() => {
@@ -77,6 +79,12 @@ function About() {
 
   return (
     <div className="max-w-7xl sm:ml-20 md:ml-20 lg:ml-50 p-4 md:p-6 overflow-x-hidden">
+
+      <SEO
+        title="About Ajmal Hussain | Software Developer"
+        description="Learn about Ajmal Hussain, his software development journey, technical background, and experience building full-stack applications."
+        path="/about"
+      />
 
       {/* Lead Heading */}
       <div className='inline-flex items-center gap-3 text-[7px] sm:text-[11px] uppercase tracking-[0.4em] text-white/60 mt-15 sm:mt-5'>

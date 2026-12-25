@@ -19,6 +19,8 @@ import Achievements from './pages/Achievements.jsx';
 import Contact from './pages/Contact.jsx';
 import NotFound from './pages/NotFound.jsx';
 
+import { HelmetProvider } from "react-helmet-async";            // React Helmet
+
 const router = createBrowserRouter([
   {
     path: "/",
@@ -42,6 +44,8 @@ const router = createBrowserRouter([
 // Setup Router in main.jsx         // ✅ Modern Way (Recommended Today)
 createRoot(document.getElementById("root")).render(
   <ThemeProvider>
-    <RouterProvider router={router} />
+    <HelmetProvider>
+      <RouterProvider router={router} />
+    </HelmetProvider>
   </ThemeProvider>
 );

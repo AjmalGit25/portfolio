@@ -3,8 +3,10 @@ import { LuPhone, LuGlobe } from "react-icons/lu";
 import { FiCalendar, FiExternalLink, FiUsers, FiUserPlus } from "react-icons/fi";
 import { FaGithub, FaTwitter, FaInstagram } from "react-icons/fa";
 import Footer from "../components/Footer.jsx";
-import {gitHubInfo, githubRepo} from "../data/github.js";
+import { gitHubInfo, githubRepo } from "../data/github.js";
 import { useEffect, useState } from "react";
+
+import SEO from "../components/SEO.jsx";
 
 function Github() {
   const [user, setUser] = useState([]);
@@ -34,6 +36,13 @@ function Github() {
 
   return (
     <div className="max-w-7xl sm:ml-20 md:ml-20 lg:ml-50 p-4 md:p-6">
+
+      <SEO
+        title="GitHub Profile | Ajmal Hussain"
+        description="Explore Ajmal Hussain's GitHub profile, repositories, coding projects, and contributions to software development."
+        path="/github"
+      />
+
       <div className="mt-15 sm:mt-5">
         {/* Dash */}
         <div

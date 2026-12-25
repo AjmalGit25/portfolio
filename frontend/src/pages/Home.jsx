@@ -3,11 +3,19 @@ import { Link } from "react-router-dom";
 import Footer from "../components/Footer.jsx";
 import { FaCode } from "react-icons/fa6";
 
+import SEO from "../components/SEO.jsx";
+
 function Home() {
   const words = ["modern", "responsive", "scalable", "reliable", "secure"];
 
   return (
     <div className='max-w-7xl sm:ml-20 md:ml-20 lg:ml-50 p-4 md:p-6'>
+
+      <SEO
+        title="Md Ajmal Hussain | Full Stack Developer"
+        description="Explore Md Ajmal Hussain's portfolio, featuring MERN stack development, React, Node.js, MongoDB, and full-stack projects."
+        path="/"
+      />
 
       {/* Lead Heading */}
       <div

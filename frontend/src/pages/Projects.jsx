@@ -10,6 +10,8 @@ import { RiCalendarLine } from "react-icons/ri";
 import { Link } from "react-router-dom";
 import ScrollToTop from "../components/ScrollToTop.jsx";
 
+import SEO from "../components/SEO.jsx";
+
 function Projects() {
   const [selected, setSelected] = useState(null);
   const [project, setProject] = useState(null);
@@ -112,6 +114,12 @@ function Projects() {
 
   return (
     <div className="max-w-7xl sm:ml-20 md:ml-20 lg:ml-50 p-4 md:p-6">
+
+      <SEO
+        title="Projects | Ajmal Hussain"
+        description="Explore Ajmal Hussain's software development projects, featuring full-stack MERN applications, web development, and AI-powered solutions."
+        path="/projects"
+      />
 
       <div className='absolute inset-0 overflow-hidden px-4 md:px-6 pointer-events-none z-0'>
         <div

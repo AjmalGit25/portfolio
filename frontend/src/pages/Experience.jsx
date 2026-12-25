@@ -6,9 +6,19 @@ import { MdOutlineWorkHistory } from "react-icons/md";
 import ReactMarkdown from "react-markdown";
 import experiences from "../data/experiences.js";
 
+import SEO from "../components/SEO.jsx";
+
 function Experience() {
   return (
     <div className="max-w-7xl sm:ml-20 md:ml-20 lg:ml-50  p-4 md:p-6">
+
+
+      <SEO
+        title="Professional Experience | Ajmal Hussain"
+        description="Explore Ajmal Hussain's journey and hands-on experience in full-stack development and AI integration."
+        path="/experience"
+      />
+
       <div className="mt-15 sm:mt-5">
         {/* Dash */}
         <div
