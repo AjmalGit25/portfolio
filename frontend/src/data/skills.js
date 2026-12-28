@@ -14,6 +14,12 @@ const coreStack = {
       glowColor: "rgba(97, 218, 251, 0.125)"
     },
     {
+      title: "Next.js",
+      icon: SiNextdotjs,
+      iconColor: "text-white",
+      glowColor: "rgba(220, 222, 221, 0.225)"
+    },
+    {
       title: "Tailwind CSS",
       icon: SiTailwindcss,
       iconColor: "text-sky-400",
@@ -173,30 +179,6 @@ const familiarSkills = [
 ];
 
 const exploringSkills = [
-  {
-    title: "Next.js",
-    icon: SiNextdotjs,
-    iconColor: "text-white",
-    glowColor: "rgba(220, 222, 221, 0.225)"
-  },
-  {
-    title: "OpenAI",
-    icon: BsOpenai,
-    iconColor: "text-white",
-    glowColor: "rgba(220, 222, 221, 0.225)"
-  },
-  {
-    title: "Claude",
-    icon: BsClaude,
-    iconColor: "text-amber-600",
-    glowColor: "rgba(250, 100, 100, 0.225)"
-  },
-  {
-    title: "Google Gemini",
-    icon: SiGooglegemini,
-    iconColor: "text-blue-600",
-    glowColor: "rgba(20, 10, 200, 0.225)"
-  },
   {
     title: "PostgreSQL",
     icon: BiLogoPostgresql,
