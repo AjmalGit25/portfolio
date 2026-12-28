@@ -139,7 +139,7 @@ function Projects() {
         <div className='absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-size-[64px_64px]'></div>
       </div>
 
-      {/* Selected Project (Modal) ===================================== */}
+      {/* Selected Project ===================================== */}
       {selected ? (
         <div
           className={`${closing ? "fade-zoomOut" : "fade-zoomIn"} py-15 sm:pt-0 font-geist`}
@@ -314,7 +314,7 @@ function Projects() {
               <div
                 key={project.id}
                 onClick={() => { setSelected(true); setProject(project) }}
-                className="border border-blue-500/40 hover:border-blue-500 rounded-2xl bg-linear-to-b from-blue-950 to-blue-900 p-1 overflow-hidden group transition-colors duration-500 cursor-pointer card-up"
+                className="border border-blue-500/40 hover:border-blue-500 rounded-2xl bg-linear-to-b from-blue-950 to-blue-900 p-1 overflow-hidden group cursor-pointer transition-colors duration-500 card-up"
               >
                 {/* Image */}
                 <div className="w-full aspect-4/2.5 bg-linear-to-l from-blue-700 to-blue-800 rounded-t-xl overflow-hidden">
