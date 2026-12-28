@@ -366,8 +366,8 @@ What I do:
 - **LeetCode**
 - Profile url: https://leetcode.com/u/AjmalAlgo
 - Achievements: 4 Badges (50 Days Badge, 100 Days Badge, 200 Days Badge, 300 Days Badge)
-- Problems Solved: 250+ (Across Easy, Medium, Hard)
-- Global Ranking: 580,519
+- Problems Solved: 300+ (Across Easy, Medium, Hard)
+- Global Ranking: 523,381
 - Contest Ranking: 1396
 - Max streak: 77
 
