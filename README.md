@@ -2,7 +2,7 @@
 
 A full-stack MERN portfolio website showcasing projects, skills, experience, certifications, and coding activity. Built with React, Node.js, Express, MongoDB, and Tailwind CSS, with an AI-powered chatbot, visitor analytics, and contact functionality.
 
-🌐 **Live:** [ajmalhussain.in](https://ajmalhussain.in)
+🌐 **Live:** [ajmalhussain.in](https://ajmalhussain.in/?ref=GitHubReadme)
 
 ---
 
@@ -125,7 +125,7 @@ Portfolio/
     ├── controllers/
     │   ├── ai.controller.js        # Chatbot message handler
     │   ├── email.controller.js     # Contact form handler
-    │   └── visitor.controller.js  # Visitor store & count
+    │   └── visitor.controller.js   # Visitor store & count
     ├── data/
     │   └── portfolioContext.js     # Gemini system instructions
     ├── models/
