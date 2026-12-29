@@ -227,3 +227,4 @@ npm run dev
 ---
 
 <p align="center">Designed & Developed by <strong>Md Ajmal Hussain</strong> ❤️</p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Georgia&size=15&pause=99999&color=C86464&center=true&vCenter=true&width=200&height=25&lines=Zoya+❤️" alt="Zoya ❤️" /></p>
