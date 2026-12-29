@@ -222,7 +222,7 @@ npm run dev
 
 ## Screenshot
 
-<p align="center"><img src="./frontend/public/PortfolioScreenshot.png" alt="Homepage" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/AjmalGit25/AjmalGit25/main/assets/PortfolioScreenshot.png" alt="Homepage" /></p>
 
 ---
 
