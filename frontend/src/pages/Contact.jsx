@@ -97,7 +97,7 @@ function Contact() {
       </div>
 
       {/* Projects heading */}
-      <h1 className='text-4xl sm:text-7xl font-black font-geist tracking-tight text-white mt-6'>
+      <h1 className='text-4xl sm:text-7xl font-black tracking-tight text-white mt-6'>
         <span>GET IN </span>
         <span className="text-blue-500">TOUCH</span>
       </h1>

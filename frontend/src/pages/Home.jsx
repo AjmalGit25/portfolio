@@ -30,7 +30,7 @@ function Home() {
         {/* Section 1: Name */}
         <section className='space-y-6 flex-2'>
 
-          <h1 className='text-4xl sm:text-5xl md:text-7xl font-black font-geist leading-[0.85] fade-left'>
+          <h1 className='text-4xl sm:text-5xl md:text-7xl font-black leading-[0.85] fade-left'>
             <span className='text-white'>Md Ajmal Hussain</span>
             <br />
             <span className='text-blue-500'>Software Developer</span>

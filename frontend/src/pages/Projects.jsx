@@ -142,7 +142,7 @@ function Projects() {
       {/* Selected Project ===================================== */}
       {selected ? (
         <div
-          className={`${closing ? "fade-zoomOut" : "fade-zoomIn"} py-15 sm:pt-0 font-geist`}
+          className={`${closing ? "fade-zoomOut" : "fade-zoomIn"} py-15 sm:pt-0`}
           onAnimationEnd={() => {
             if (closing) {
               setSelected(null);

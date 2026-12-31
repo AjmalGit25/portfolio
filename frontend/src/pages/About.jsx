@@ -97,7 +97,7 @@ function About() {
       <div className="flex flex-col xl:flex-row items-center justify-center gap-10 mt-6">
         {/* Section 1: About Me */}
         <section className="flex-2">
-          <h1 className='text-4xl sm:text-7xl uppercase font-black font-geist text-white'>
+          <h1 className='text-4xl sm:text-7xl uppercase font-black text-white'>
             About <span className='text-blue-500'>Me</span>
           </h1>
 
@@ -236,7 +236,7 @@ function About() {
 
           <div className="flex-2">
             <h1 className="text-4xl font-bold">LeetCode <span className="text-amber-500">Profile</span></h1>
-            <p className="text-white/80">AjmalAlgo • Rank: <span className="text-amber-500">523,381</span>
+            <p className="text-white/80">AjmalAlgo • Rank: <span className="text-amber-500">510,345</span>
             </p>
           </div>
 

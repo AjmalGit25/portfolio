@@ -28,7 +28,7 @@ function Skills() {
   const skillTextClass = "text-xs md:text-sm font-semibold text-white/70 uppercase group-hover:text-white transition-colors";
 
   return (
-    <div className="max-w-7xl sm:ml-20 md:ml-20 lg:ml-50 p-4 md:p-6 font-geist">
+    <div className="max-w-7xl sm:ml-20 md:ml-20 lg:ml-50 p-4 md:p-6">
 
       <SEO
         title="Technical Skills | Ajmal Hussain"
